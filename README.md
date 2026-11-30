@@ -51,6 +51,14 @@ Go 二进制通过 `//go:embed` 打包 `web/dist`、主题、背景音和物种�
 
 前端在 `web/` 里跑 `npm run typecheck`、`npm test` 和 `npm run build`；Go 侧用 `CGO_ENABLED=0 go test ./...`。覆盖计时、存档回滚、物种遇见顺序、背景音总量、减少动态效果和快捷键校验。
 
+## 打赏
+
+如果小海底帮到了你，可以扫码请我喝杯咖啡，金额随意。
+
+<img src="https://reef.echovic.com/assets/support/wechat.png" alt="微信收款码" width="200">
+
+打赏为自愿馈赠，不提供任何商品或服务，也不解锁任何功能。
+
 ## 致谢与许可
 
 基于 [MyGo](https://github.com/egoist/mygo) 构建，第三方许可见 [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt)。源代码以 [MIT](LICENSE) 开源；`web/public/sounds` 里的录音属于公共领域，出处同样在 [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt)。

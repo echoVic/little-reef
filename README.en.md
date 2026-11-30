@@ -51,6 +51,14 @@ The Go binary embeds `web/dist`, themes, sounds and the species table with `//go
 
 The frontend runs `npm run typecheck`, `npm test` and `npm run build` inside `web/`; the Go side runs `CGO_ENABLED=0 go test ./...`. They cover timing, save rollback, visitor order, total sound size, Reduce Motion and shortcut validation.
 
+## Support
+
+If 小海底 is useful to you, feel free to buy me a coffee — any amount is welcome.
+
+<img src="https://reef.echovic.com/assets/support/wechat.png" alt="WeChat Pay QR code" width="200">
+
+Tips are voluntary gifts — they do not buy goods or services and do not unlock any features.
+
 ## Credits and license
 
 Built on [MyGo](https://github.com/egoist/mygo); third-party notices are in [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt). The source is [MIT](LICENSE); the recordings in `web/public/sounds` are public domain, with sources listed in the same notices file.
